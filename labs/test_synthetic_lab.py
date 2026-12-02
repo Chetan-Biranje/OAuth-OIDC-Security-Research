@@ -2,6 +2,7 @@
 import hmac
 import unittest
 
+
 def callback_allowed(registered_uri, requested_uri, expected_state, received_state, age_seconds):
     # Synthetic policy illustration, not a complete OAuth implementation.
     return (registered_uri == requested_uri and bool(expected_state)
